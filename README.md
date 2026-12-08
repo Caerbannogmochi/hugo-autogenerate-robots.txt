@@ -2,7 +2,7 @@
 A quite messy method of autogenerating a robots.txt file, for use with Hugo websites
 
 # Preliminary Notes
-This program expects you to assign a custom variable called "permission" to the bulk of your pages. This is because I built it to work with my automatic CC copyright tool, and so the variable was already there. Thus, the code expects you to have a fully capitalized name for one of the creative commons licenses there; if that isn't present it won't do much.
+This program expects you to assign a custom variable called "permission" to the bulk of your pages. This is because I built it to work with my automatic CC copyright tool, and so the variable was already there. Thus, the code expects you to have a fully capitalized name for one of the creative commons licenses there; if that isn't present it won't do much. There is also a "restricted" classification, for pages you don't want to leave your website. This repository includes a banner you can use if you wish, although you will need to put a reference to it in your layouts.
 
 In use, it may look like:
 
