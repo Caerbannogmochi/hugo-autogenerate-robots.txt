@@ -1,0 +1,50 @@
+{{- $date_lock_delay_in_months := 3 }} //Yeah... I have no idea if this still does anything lol
+
+
+{{- $data := hugo.Data.robots -}}
+    {{- range $data.groups }}
+        {{- if .comment }}
+        {{ .comment }}
+        {{ end }}
+
+
+
+    {{- range .user_agents }}
+        User-agent: {{ . }}
+        {{- end }} // This gets the list of user agents from the current group and puts them all in a line.
+        
+            {{- $nopermit := .no_permission }}
+            {{- $evilcheck := .no_permission }} // this is what lets a universal ban be enacted. There's probably a neater way to do this, I just don't know how.
+            {{- range $evilcheck }}
+        Disallow: {{- . }}
+                {{- end }}
+            {{- $pages := site.Pages }}
+            {{- $banned := where $pages "Params.permission" "in" $nopermit }} // This goes page by page and checks all permissions. This refers to a custom variable of mine that currently doesn't seem to be causing problems.
+        {{- range $banned }}
+        Disallow: {{- . }}    
+        {{- end }}    
+        {{- if .date_lock }}
+            {{- $pages := where $pages "Params.permission" "not in" $nopermit }}
+            {{- range $pages }}
+                {{- $d := .Date.AddDate 0 1 0 }}
+                {{- if $d.After time.Now }}
+        Disallow: {{- . }}
+                {{- end }}
+            {{- end }}
+            
+        {{ end }}    
+---
+            
+        DEBUG:
+        {{ $nopermit }}
+        {{ $banned }}
+        
+---
+{{ end }}
+        
+    DEBUG PART 2:
+{{ range .RegularPages.ByParam "permission" }}
+    In {{ .Date.Format "Jan 2006"  }}, {{ . }} was published. It has permission {{ .Params.permission }}.         
+{{- end }}
+   
+   

@@ -1,0 +1,246 @@
+# {{ $badbots := slice "AddSearchBot" "AI2Bot" "AI2Bot-DeepResearchEval" "Ai2Bot-Dolma" "aiHitBit" "amazon-kendra"
+#  "AmazonBuyForMe" "Amzn-User" "anthropic-ai" "ApifyBot" "ApifyWebsiteContentCrawler" "Applebot-Extended" "Aranet-SearchBot"
+#  "Awario" "AzureAI-SearchBot" "bedrockbot" "Bravebot" "Brightbot" "Brightbot 1.0" "BuddyBot" "CCBot" "ChatGLM-Spider" "ChatGPT-User"
+#  "Amazonbot" "Andibot" "Anomura" "Applebot" "atlassian-bot" "bigsur.ai" "ChatGPT Agent" "Claude-Code" "Claude-SearchBot"
+#  "Claude-User" "Claude-Web" "ClaudeBot" "Cloudeflare-AutoRAG" "CloudVertexBot" "Code" "cohere-ai" "cohere-training-data-crawler"
+#  "Cotoyogi" "Crawl4AI" "Crawlspace" "Datenbank Crawler" "DeepSeekBot" "Devin" "Diffbot" "DuckAssistBot" "Echobox Bot"
+#  "EchoboxBot" "ExaBot" "FacebookBot" "facebookexternalhit" "Factset_spyderbot" "FirecrawlAgent" "FriendlyCrawler"
+#  "Gemini-Deep-Research" "Google-Agent" "Google-CloudVertexBot" "Google-Extended" "Google-Firebase" "Google-Gemini-CLI"
+#  "Google-NotebookLM" "GoogleAgent-Mariner" "GoogleOther" "GoogleOther-Image" "GoogleOther-Video" "GPTBot" "HenkBot"
+#  "iAskBot" "iaskspider" "iaskspider/2.0" "IbouBot" "ICC-Crawler" "ImagessiftBot" "imageSpider" "img2dataset" "ISSCyberRiskCrawler"
+#  "kagi-fetcher" "Kangaroo Bot" "KlaviyoAIBot" "KunatoCrawler" "Iaon-huggingface-processor" "LAIONDownloader" "LCC" "LinerBot"
+#  "Linguee Bot" "Manus-User" "meta-externalagent" "Meta-ExternalAgent" "meta-externalfetcher" "Meta-ExternalFetcher" "meta-webindexer"
+#  "MistralAI-User" "MistralAI-User/1.0" "MyCentralAIScraperBot" "NagetBot" "netEstate Imprint Crawler" "newsai" "NotebookLM"
+#  "NovaAct" "OAI-SearchBot" "omgili" "omgilibot" "OpenAI" "opencode" "Operator" "PanguBot" "Panscient" "panscient.com" "Perplexity-User"
+#  "PerplexityBot" "PetalBot" "PhindBot" "Poggio-Citations" "Poseidon Research Crawler" "QualifiedBot" "QuillBot" "quillbot.com"
+#  "SBIntuitionsBot" "Scrapy" "SemrushBot.OCOB" "ShapBot" "Sidetrade indexer bot" "Spider" "TavilyBot" "Terra Cotta" "TerraCotta"
+#  "Thinkbot" "TikTokSpider" "Timpibot" "Trae" "TwinAgent" "VelenPublicWebCrawler" "WARDBot" "Webzio-Extended" "webzio-extended"
+#  "wpbot" "WRTNBot" "YaK" "YandexAdditional" "YandexAdditionalBot" "YouBot" "ZanistaBot"
+# }}
+
+groups: 
+  - comment: "Block AI Scraper tools"
+    user_agents:
+      - AI2Bot
+      - AI2Bot-DeepResearchEval
+      - Ai2Bot-Dolma
+      - aiHitBot
+      - Amazonbot
+      - AmazonBuyForMe
+      - Andibot
+      - anthropic-ai
+      - ApifyBot
+      - ApifyWebsiteContentCrawler
+      - Applebot-Extended
+      - Aranet-SearchBot
+      - Awario
+      - AzureAI-SearchBot
+      - bedrockbot
+      - bigsur.ai
+      - Bravebot
+      - Brightbot
+      - Brightbot 1.0
+      - BuddyBot
+      - Bytespider
+      - CCBot
+      - Channel3Bot
+      - ChatGLM-Spider
+      - ChatGPT-Agent
+      - Claude-Code
+      - Claude-Web
+      - ClaudeBot
+      - Cloudflare-AutoRAG
+      - CloudVertexBot
+      - Code
+      - cohere-training-data-crawler
+      - Cotoyogi
+      - Crawl4AI
+      - Crawlspace
+      - Datenbank Crawler
+      - DeepSeekBot
+      - Devin
+      - Diffbot
+      - Echobot Bot
+      - EchoboxBot
+      - ExaBot
+      - FacebookBot
+      - facebookexternalhit
+      - Factset_spyderbot
+      - FirecrawlAgent
+      - FriendlyCrawler
+      - Gemini-Deep-Research
+      - Google-Agent
+      - Google-CloudVertex-Bot
+      - Google-Extended
+      - Google-Firebase
+      - Google-Gemini-CLI
+      - Google-NotebookLM
+      - GoogleAgent-Mariner
+      - GoogleOther
+      - GoogleOther-Image
+      - GoogleOther-Video
+      - GPTBot
+      - HenkBot
+      - iAskBot
+      - iaskspider
+      - ICC-Crawler
+      - ImagesiftBot
+      - imageSpider
+      - img2dataset
+      - ISSCyberRiskCrawler
+      - kagi-fetcher
+      - Kangaroo Bot
+      - KlavioAIBot
+      - KunatoCrawler
+      - laion-huggingface-processor
+      - LAIONDownloader
+      - LCC
+      - Linguee Bot
+      - LinkupBot
+      - Manus-User
+      - meta-externalagent
+      - Meta-ExternalAgent
+      - meta-webindexer
+      - MistralAI-User
+      - MistralAI-User/1.0
+      - MyCentralAIScraperBot
+      - NagetBot
+      - netEstate Imprint Crawler
+      - newsai
+      - NotebookLM
+      - NovaAct
+      - omgili
+      - omgilibot
+      - OpenAI
+      - OAI-AdsBot
+      - opencode
+      - Operator
+      - PanguBot
+      - Panscient
+      - panscient.com
+      - PetalBot
+      - PerplexityBot
+      - Poggio-Citations
+      - Poseidon Research Crawler
+      - QualifiedBot
+      - QuillBot
+      - quillbot.com
+      - SBIntuitionsBot
+      - Scrapy
+      - SemrushBot-OCOB
+      - SemrushBot-SWA
+      - ShapBot
+      - Sidetrade indexer bot
+      - Spider
+      - TavilyBot
+      - tencent-cloud
+      - Terra Cotta
+      - TerraCotta
+      - Thinkbot
+      - TikTokSpider
+      - Timpibot
+      - Trae
+      - TwinAgent
+      - VelenPublicWebCrawler
+      - WARDBot
+      - webzio-extended
+      - wpbot
+      - WRTNBot
+      - YaK
+      - YandexAdditional
+      - YandexAdditionalBot
+      - YouBot
+      - ZanistaBot
+    no_permission:
+      - /
+      - BY-SA
+      - BY-SA-NC
+      - BY-NC-SA
+      - BY-NC
+      - BY-ND
+      - BY-ND-NC
+      - BY-NC-ND
+      - BY
+      - restricted
+    date_lock: false
+    is_evil: true
+    
+  - comment: "Restrict AI browsers"
+    user_agents:
+      - AddSearchBot
+      - AhrefsBot
+      - amazon-kendra
+      - Amzn-SearchBot
+      - Amzn-User
+      - Anomura
+      - atlassian-bot
+      - ChatGPT-User
+      - Claude-user
+      - cohere-ai
+      - DuckAssistBot
+      - iaskspider/2,0
+      - IbouBot
+      - LinerBot
+      - LinkedInBot
+      - Mj12Bot
+      - meta-externalfetcher
+      - Meta-ExternalFetcher
+      - OAI-SearchBot
+      - Perplexity-User
+      - PhindBot
+      - Twitterbot
+      - wikimedia-zotero-translation-server
+      - googlebot # Google is being a pile of shit right now
+    no_permission:
+        #- "BY-SA"
+        #- "BY-SA-NC"
+        - restricted
+    date_lock: true
+    is_evil: false
+ 
+  - comment: "Good Search bots (and everyone else)"
+    user_agents:
+      - applebot
+      - Baiduspider
+      - "*"
+      - bingbot
+      - duckduckbot
+      - Kagibot
+      - marginalia
+      - MojeekBot
+      - mojeekbot
+      - qwantbot
+      - Slurp
+      - wikimedia-citoid
+      - yandexbot
+      - YandexBot
+    no_permission:
+      - restricted
+    date_lock: false
+    is_evil: false
+    
+    # also YAML hates asterisks.
+    # But anyway, here's the notes I wish i could put in the robots.txt file:
+    # {{- is preventing extra lines that would mess up the file.
+    # $date_lock_delay_in_months is how many months you *don't* want AI search agents to have direct acess to the page.
+    
+    # This system expects you to have a parameter on your pages called "permission" that lists *one* permission tier. 
+    # It assumes any unlabled page is meant to be acessible to all
+    # And will probably link up with some of my own personal kludge code so I can be a little lazier.
+    # My intentions for the permission tiers are:
+      # BY[...]: I do a bunch of CC licensed writing, and I don't immediately want it fed to the scrapers.
+      # (Worship my benevolence, for I know the legal troubles they bring upon themselves by NOT sharing alike (SA))
+      # This is why I have the date lock: it's a human-exclusive preview.
+      # It's also why I don't have date lock for the genuine offenders: I never want them to get their grubby gears on my writing.
+    
+      # restricted: I don't want this to leave my website. Like, at all.
+      # Some stuff I write doesn't belong *all* over the internet. I'd like to share it, but I'd like to control where it goes.
+      # When I label something as restricted, it'll be because I have a moral obligation to do everything I can to keep it away from AI.
+      # That, or I don't want my 'evil' scheming to get blasted all over the internet my players in the one campaign to find.
+    
+  # Finally, there's the debug stuff
+  # I don't think it hurts anything, I don't know that it *can* be commented out, and so it stays.
+  # If something goes wrong, look there first.
+  # The brackets are what's in "no_permission" for the group
+  # Pages refers to how many pages the NON-DATE LOCKED restrictions say should be disallowed.
+  # Finally, the list at the bottom is there so you can manually check that there are no mismatches between what should be disallowed and what is.
