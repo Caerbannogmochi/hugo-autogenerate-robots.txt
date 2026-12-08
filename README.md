@@ -15,3 +15,8 @@ toc = true
 +++  
 
 This code has a tough time with bulk bans, like the one I established for the AI crawlers -- if you use this and find a way to get just the slash while maintaining page-by-page bans, let me know. Otherwise, that's why I fling all the no permission bits right in front of the actual bans. Additionally, although there is supposed to be a time-based date lock (to give humans a head start for reading some articles), I have no clue if it actually works.
+
+# Things that would be cool at some point, but IDK how I'd actually do them:
+- Find a way to automatically update the various lists of crawlers
+- Have the final robots.txt file not contain extraneous information (I.G, anything other than the / for bulk bans)
+- Have a toggle for the debug info.
